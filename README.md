@@ -1,6 +1,6 @@
 # Doom HP Tracker
 
-A RuneLite plugin that tracks Doom of Mokhaiotl's HP and highlights its tile when your hit is predicted to kill it.
+A RuneLite plugin that tracks Doom of Mokhaiotl's HP and highlights its tile when your hit is predicted to kill it. Similar to Tzhaar-hp-tracker. 
 
 ## Features
 
